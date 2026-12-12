@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colibrí · Fernando Lizarraga</title>
+<meta name="description" content="Del primer trazo al vuelo. Descubre en 23 segundos una experiencia web 3D independiente con el iPad Pro M5.">
+<meta property="og:title" content="Colibrí · Del primer trazo al vuelo">
+<meta property="og:description" content="Mira el corto y prueba el iPad Pro M5 en 3D desde tu navegador. Por Fernando Lizarraga.">
+<meta property="og:image" content="https://alejandro7489.github.io/colibri-m5/cover.jpg">
+<meta property="og:url" content="https://alejandro7489.github.io/colibri-m5/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 68% 0%,#133731,transparent 67%),#06100f;color:#fcfff9;font:16px/1.48 system-ui,sans-serif;margin:0;min-height:100svh;display:grid;place-items:center}
+main{width:min(94vw,1230px,135vh);padding:18px 0}header,footer,div{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+strong{font-size:27px;letter-spacing:-1.4px}strong i{color:#ceff87;font-family:Georgia,serif;font-weight:400}a{color:inherit;text-underline-offset:.25em}
+video{width:100%;display:block;background:#000;aspect-ratio:16/9;border-radius:16px;box-shadow:0 0 0 1px #ffffff21,0 22px 80px #0004;margin:20px 0}
+section{max-width:660px}p{margin:0;font-size:clamp(20px,2.6vw,33px);line-height:1.18;letter-spacing:-.04em}
+small{display:block;margin-top:10px;color:#afc6be;font-size:14px}
+#go{background:#cffd8b;color:#101b0e;font-weight:650;border-radius:30px;padding:14px 23px;text-decoration:none}#go:hover{background:white}
+@media(max-width:770px){main{width:92vw}strong{font-size:23px}footer{gap:24px}header a{font-size:14px}}
+</style></head><body>
+<main><header><strong>Colibrí <i> / M5</i></strong><a href="https://www.linkedin.com/in/fernando-alejandro-lizarraga-barrios-88ba53173">Fernando Lizarraga</a></header>
+<video controls playsinline preload="none" poster="cover.jpg" src="colibri.mp4" aria-label="Colibrí · iPad Pro M5"></video>
+<footer><section><p id="title">El siguiente trazo lo haces tú.</p>
+<small id="note">Concepto independiente de Fernando Lizarraga, sin afiliación con Apple.</small></section>
+<div><a id="talk" href="https://www.linkedin.com/in/fernando-alejandro-lizarraga-barrios-88ba53173">Hablemos de tu producto</a><a id="go" href="https://colibri-m5.cayte-iagemi.chatgpt.site/">Probar en 3D</a></div></footer></main>
+<script>
+const lang=navigator.language.slice(0,2), copy={en:['Your turn to draw the next stroke.','An independent concept by Fernando Lizarraga, unaffiliated with Apple.','Discuss your product','Try it in 3D'],pt:['O próximo traço é seu.','Conceito independente de Fernando Lizarraga, sem vínculo com a Apple.','Fale sobre seu produto','Testar em 3D']};
+if(copy[lang]){document.documentElement.lang=lang;['title','note','talk','go'].forEach((id,i)=>document.getElementById(id).textContent=copy[lang][i])}
+</script></body></html>
